@@ -24,4 +24,5 @@ public class InputValidator {
 
         return salary > 0;
     }
+    
 }
