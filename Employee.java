@@ -19,7 +19,7 @@ public class Employee {
         this.department = department;
         this.salary = salary;
     }
-
+hgksahjlafsnjl
 
     // Constructor for existing employee
     public Employee(
@@ -55,5 +55,6 @@ public class Employee {
 
     public double getSalary() {
         return salary;
+        // println("Hello"); // This line will cause a compilation error as it's not a valid statement
     }
 }
